@@ -6,7 +6,20 @@
 
 #### Cloud Backup
 > Ability to back up and restore to and from cloud
+
+#### Support for ZIP
+> Currently TAR and GZ are used for compressed files. Add support with ZIP archive format for extensions and backup 
+
+#### B2B and Multivendor
+> Provide more B2B features and Multi-Vendor support
+
+#### Add support for PostgreSQL database
+> Add driver and support for PostgreSQL database and relational database approach
+
 ..
+
+
+
 
 ***
 
