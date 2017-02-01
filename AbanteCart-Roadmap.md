@@ -4,7 +4,7 @@
 #### Order edit audit
 > Ability to edit orders with audit trail. Order edits will require original order cancellations or order split. Approach is still in discussion.
 
-#### Cloud Backup
+#### Cloud Backup ☁️ 
 > Ability to back up and restore to and from cloud
 
 #### Support for ZIP
