@@ -1,7 +1,10 @@
 
 ## See what we are working on and planning
 
+#### Order edit audit: Ability to edit orders with audit trail. Order edits will require original order cancellations or order split. Approach is still in discussion.
 ..
+
+***
 
 Do you have an idea or suggestion you like to share?
 
