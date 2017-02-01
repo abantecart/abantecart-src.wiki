@@ -17,10 +17,26 @@ Remember that the main advantage of standards is that every piece of code looks 
 * Example URLs
 * Naming Conventions
 * File Formats
-* Error Handling Guidelines
+* [Error Handling Guidelines](#error-handling-guidelines)
 * Best practices
 
 ***
 
 ### PHP Code Tags <a name="php-code-tags"></a>
 Always use `<?php ?>` to delimit PHP code, not the `<? ?>` shorthand.
+
+### Error Handling Guidelines <a name="error-handling-guidelines"></a>
+AbanteCart offers sophisticated mechanism to handle errors and debug code. 
+Error handling controlled in admin -> system -> settings . Click System tab - here you have controls for error logging
+<p class="note-description">
+<b>Display Errors:</b> <br>
+Log Errors<br>
+Show Debug Info<br>
+<b>Debug Level:</b><br>
+Level 0 - no logs , only exception errors<br>
+Level 1 - errors and warnings<br>
+Level 2 - #1 + mysql site load, php file execution time and page elements load time<br>
+Level 3 - #2 + basic logs and stack of execution<br>
+Level 4 - #3 + dump mysql statements<br>
+Level 5 - #4 + intermediate variable <br>
+</p>
