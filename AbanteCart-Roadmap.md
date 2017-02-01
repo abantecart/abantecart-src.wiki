@@ -5,7 +5,7 @@
 
 Do you have an idea or suggestion you like to share?
 
-Post your comment in the forum:
+### Post your comment in the forum:
 [Idea Pools](http://forum.abantecart.com/index.php/board,38.0.html)
 This is a board for new ideas and features voting only. 
 
