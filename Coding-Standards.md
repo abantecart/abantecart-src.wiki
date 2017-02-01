@@ -20,5 +20,7 @@ Remember that the main advantage of standards is that every piece of code looks 
 * Error Handling Guidelines
 * Best practices
 
+***
 
-<a name="php-code-tags"></a>Always use `<?php ?>` to delimit PHP code, not the `<? ?>` shorthand.
+### PHP Code Tags <a name="php-code-tags"></a>
+Always use `<?php ?>` to delimit PHP code, not the `<? ?>` shorthand.
