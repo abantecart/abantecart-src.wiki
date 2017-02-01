@@ -12,7 +12,7 @@ Remember that the main advantage of standards is that every piece of code looks 
 * Arrays
 * Comments
 * Including Code
-* PHP Code Tags
+* [PHP Code Tags](#php-code-tags)
 * Using SVN
 * Example URLs
 * Naming Conventions
@@ -20,3 +20,5 @@ Remember that the main advantage of standards is that every piece of code looks 
 * Error Handling Guidelines
 * Best practices
 
+
+<a name="php-code-tags"></a>Always use `<?php ?>` to delimit PHP code, not the `<? ?>` shorthand.
