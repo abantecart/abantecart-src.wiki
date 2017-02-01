@@ -6,7 +6,7 @@ Remember that the main advantage of standards is that every piece of code looks 
 ### Table of Contents
 * Indenting and Line Length
 * Control Structures
-* Function Calls
+* [Function Calls](#function-calls)
 * Class Definitions
 * Function Definitions
 * Arrays
@@ -21,6 +21,8 @@ Remember that the main advantage of standards is that every piece of code looks 
 * Best practices
 
 ***
+### Function Calls <a name="function-calls"></a>
+Functions should be called with no spaces between the function name, the opening parenthesis, and the first parameter; spaces between commas and each parameter, and no space between the last parameter, the closing parenthesis, and the semicolon.
 
 ### PHP Code Tags <a name="php-code-tags"></a>
 Always use `<?php ?>` to delimit PHP code, not the `<? ?>` shorthand.
